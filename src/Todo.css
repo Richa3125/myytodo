@@ -1,0 +1,80 @@
+html, body {
+    background-color: beige;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    min-height: 100vh;
+  }
+  
+  .main {
+    margin-top: 10px;
+    width: 500px;
+    text-align: center;
+  }
+  
+  .add {
+    color: blue;
+    font-size: 15px;
+    padding: 10px;
+    width: 350px;
+    border-radius: 5px;
+    border: 1px solid gray;
+  }
+  
+  .addbtn {
+    padding: 10px;
+    background-color: rgb(239, 71, 71);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+  }
+  
+
+  .todo-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff7e6;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+   
+  }
+  
+ 
+  .left {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+  
+ 
+  .completed {
+    text-decoration: line-through;
+    color: gray;
+  }
+  
+  
+  .date {
+    font-size: 12px;
+    color: #666;
+  }
+  
+
+  .delete-btn {
+    background: none;
+    border: none;
+    color: red;
+    font-size: 20px;
+    cursor: pointer;
+  }
+  
